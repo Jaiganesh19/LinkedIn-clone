@@ -58,4 +58,4 @@ All names, companies and job listings are placeholder data used for demonstratio
 
 ## Author
 
-Your Name
+Jai Ganesh J
