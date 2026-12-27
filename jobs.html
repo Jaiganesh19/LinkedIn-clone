@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jobs | LinkedIn</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-inner">
+  <a class="logo" href="home.html">in</a>
+  <input class="search" type="text" placeholder="Search">
+  <nav class="tabs">
+    <a href="home.html" data-p="home"><span class="ico">🏠</span>Home</a>
+    <a href="networks.html" data-p="networks"><span class="ico">👥</span>My Network</a>
+    <a href="jobs.html" class="active"><span class="ico">💼</span>Jobs</a>
+    <a href="notifications.html" data-p="notifications"><span class="ico">🔔</span>Notifications</a>
+    <a href="profile.html" data-p="profile"><span class="ico">👤</span>Me</a>
+  </nav>
+</div></header>
+<div class="layout cols-2L">
+
+  <aside>
+    <div class="card pad">
+      <h3>Search jobs</h3>
+      <label class="field"><span>Role</span><input type="text" placeholder="e.g. Web Developer"></label>
+      <label class="field"><span>Location</span><input type="text" placeholder="e.g. New Delhi"></label>
+      <label class="field"><span>Experience</span>
+        <select><option>Fresher</option><option>1-3 years</option><option>3-5 years</option><option>5+ years</option></select>
+      </label>
+      <h3 style="margin-top:12px">Filters</h3>
+      <label class="check"><input type="checkbox"> Remote</label>
+      <label class="check"><input type="checkbox"> Internship</label>
+      <label class="check"><input type="checkbox"> Full-time</label>
+      <a class="btn fill block" href="#" style="margin-top:12px">Search</a>
+      <a class="btn block" href="#" style="margin-top:8px">⚙️ Customize preferences</a>
+    </div>
+    <div class="card pad">
+      <h3>Resume</h3>
+      <p class="muted" style="margin:6px 0 10px">Upload your resume to apply faster.</p>
+      <a class="btn block" href="#">📄 Upload resume</a>
+    </div>
+  </aside>
+
+  <main>
+    <div class="card">
+      <h2>Top job picks for you</h2>
+      <p class="muted" style="padding:0 16px">Based on your profile and search history</p>
+      <div class="chips"><span class="chip on">Web Developer</span><span class="chip">Remote</span><span class="chip">Internship</span><span class="chip">New Delhi</span></div>
+
+      <div class="job"><div class="logo-box c1">T</div><div class="info"><h3>Front-End Developer</h3><p>TechSoft Pvt Ltd</p><p class="muted">New Delhi · Fresher · Full-time</p></div><a class="btn fill" href="#">Easy Apply</a></div>
+      <div class="job"><div class="logo-box c2">A</div><div class="info"><h3>Web Developer Intern</h3><p>Apex Solutions</p><p class="muted">Remote · Internship</p></div><a class="btn fill" href="#">Easy Apply</a></div>
+      <div class="job"><div class="logo-box c3">C</div><div class="info"><h3>UI Developer</h3><p>CodeLabs</p><p class="muted">Gurugram · 1-3 years</p></div><a class="btn fill" href="#">Easy Apply</a></div>
+      <div class="job"><div class="logo-box c4">I</div><div class="info"><h3>Junior Software Engineer</h3><p>InfoTech</p><p class="muted">Noida · Fresher</p></div><a class="btn fill" href="#">Easy Apply</a></div>
+      <a class="more" href="#">Show all →</a>
+    </div>
+  </main>
+
+</div>
+</body></html>
